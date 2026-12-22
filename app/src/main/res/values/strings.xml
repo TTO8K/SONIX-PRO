@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SONIX IPTV</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_live_tv">البث المباشر</string>
+    <string name="nav_movies">الأفلام</string>
+    <string name="nav_series">المسلسلات</string>
+    <string name="nav_categories">التصنيفات</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_search">بحث</string>
+    <string name="nav_settings">الإعدادات</string>
+</resources>
